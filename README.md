@@ -1,3 +1,5 @@
+
+
 # EDA IR Drop Prediction
 ## Update
 - 2023/08/04<br>
@@ -18,6 +20,7 @@ Additionally, for one prediction process only costs about 2 seconds.
 5. opencv
 6. pandas
 7. pytorch 1.12.0
+8. tqdm
 ## Model Overview
 |feature         | discribe                   |
 |------------------|-----------------------|
